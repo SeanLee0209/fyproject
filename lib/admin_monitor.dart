@@ -2,18 +2,6 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:fl_chart/fl_chart.dart';
 
-/// Monitor screen for an AI‑Powered Emotional Monitoring & Counseling Escalation System
-///
-/// Features in this file:
-/// 1) Mood Tracker Dashboard (line chart of daily mood scores)
-/// 3) Wellness Score (composite score visual + breakdown)
-///
-/// Integration guide:
-/// - Add `fl_chart: ^0.68.0` (or latest) to pubspec.yaml under dependencies.
-/// - Use `Navigator.push(context, MaterialPageRoute(builder: (_) => const MonitorScreen()));`
-/// - Replace the sample data source `_sampleEntries` with your repository/service call.
-/// - Hook your AI insight strings to `insightProvider()` to replace the simple rule-based insights here.
-
 class MonitorScreen extends StatefulWidget {
   const MonitorScreen({super.key});
 
@@ -152,7 +140,6 @@ List<String> generateInsights(List<MoodEntry> entries, WellnessScore wellness) {
 
 String _title(String s) => s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
 
-/// ——— WIDGETS ———————————————————————————————————————————————————————————
 
 class _Section extends StatelessWidget {
   const _Section({required this.title, this.trailing, required this.child});
@@ -461,8 +448,6 @@ class _Chip extends StatelessWidget {
     );
   }
 }
-
-/// ——— SAMPLE DATA (Replace with real repository/service) ————————————————
 
 List<MoodEntry> _sampleEntries() {
   final now = DateTime.now();

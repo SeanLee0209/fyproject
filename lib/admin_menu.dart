@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'user_history.dart';
 import 'admin_monitor.dart';
 import 'admin_counselling.dart';
-import 'login.dart'; // <-- Import LoginPage
+import 'login.dart';
 
 class AdminMenuPage extends StatelessWidget {
   const AdminMenuPage({super.key});
@@ -29,7 +29,6 @@ class AdminMenuPage extends StatelessWidget {
         ],
       ),
       body: Container(
-        // Background gradient
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             begin: Alignment.topCenter,

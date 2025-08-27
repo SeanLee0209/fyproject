@@ -16,7 +16,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
   final ImagePicker _picker = ImagePicker();
   bool _isEscalated = false;
 
-  // ✅ Escalate to Admin
+  // Escalate to Admin
   void _escalateToCounselor() {
     if (_isEscalated) return;
 
@@ -36,7 +36,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
     );
   }
 
-  // ✅ Send text message
+  // Send text message
   void _sendMessage() {
     if (_controller.text.trim().isEmpty) return;
     setState(() {
@@ -49,7 +49,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
 
     _controller.clear();
 
-    // Fake bot reply
+    // Bot reply
     Future.delayed(const Duration(milliseconds: 500), () {
       setState(() {
         _messages.add({
@@ -61,7 +61,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
     });
   }
 
-  // ✅ Pick image
+  // Pick image
   Future<void> _pickImage() async {
     final XFile? pickedFile =
         await _picker.pickImage(source: ImageSource.gallery);
@@ -74,7 +74,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
         });
       });
 
-      // Fake bot reply
+      // Bot reply
       Future.delayed(const Duration(milliseconds: 600), () {
         setState(() {
           _messages.add({
@@ -87,7 +87,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
     }
   }
 
-  // ✅ Build chat bubble
+  //Build chat bubble
   Widget _buildMessage(Map<String, dynamic> msg) {
     final bool isUser = msg["isUser"] ?? false;
 
@@ -140,7 +140,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
       ),
       body: Column(
         children: [
-          // ✅ Chat Messages
+          //Chat Messages
           Expanded(
             child: ListView.builder(
               padding: const EdgeInsets.all(10),
@@ -151,7 +151,7 @@ class _ChatbotPageState extends State<ChatbotPage> {
             ),
           ),
 
-          // ✅ Input Bar
+          //Input Bar
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
             color: Colors.grey[200],

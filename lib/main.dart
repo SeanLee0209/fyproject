@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'login.dart';
 import 'register.dart';
-import 'testing.dart';
 import 'user_menu.dart';
 import 'chatbot.dart';
 import 'user_history.dart';
@@ -29,7 +28,6 @@ class MyApp extends StatelessWidget {
         '/chatbot': (context) => const ChatbotPage(),
         '/user_history': (context) => const UserHistoryPage(),
         '/admin_monitor': (context) => const MonitorScreen(),
-        '/testing': (context) => const TestingPage(),
         '/counselling': (context) => const AdminCounsellingPage(),
       },
     );

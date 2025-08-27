@@ -23,6 +23,7 @@ class User {
 // In-memory registered users list
 List<User> registeredUsers = [
   User(username: "admin", password: "admin123", role: "admin"),
+  User(username: "user", password: "user123", role: "user"),
 ];
 
 
@@ -37,8 +38,7 @@ class _RegisterPageState extends State<RegisterPage> {
 
   bool _obscurePassword = true;
   bool _obscureConfirmPassword = true;
-  final String _role = "user"; // Default role
-
+  final String _role = "user";
   @override
   Widget build(BuildContext context) {
     return Scaffold(
